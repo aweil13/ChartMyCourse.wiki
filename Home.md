@@ -2,4 +2,4 @@ Welcome to the ChartMyCourse wiki!
 
 # ChartMyCourse Design Documents
 
-* MVP list
+*[MVP list](https://github.com/aweil13/ChartMyCourse/wiki/MVP-list)
