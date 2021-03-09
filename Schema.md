@@ -41,6 +41,16 @@
 * index on commenter_id, refers to users
 *index on course_id, refers to courses
 
+## friends
+| column name | data type | details                        |
+|------------:|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| friend_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
+* index on user_id, refers to users
+* index on friend_id, refers to users
 
 
