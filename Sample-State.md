@@ -1,7 +1,7 @@
 ```{
-     entities: {
+    entities: {
         users: {
-           1 : {
+            1 : {
              id: 1,
              username: "aweil13",
              email: "aleweil13@academy.io"
