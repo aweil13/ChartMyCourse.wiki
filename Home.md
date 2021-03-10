@@ -4,3 +4,4 @@ Welcome to the ChartMyCourse wiki!
 
 * [MVP list](https://github.com/aweil13/ChartMyCourse/wiki/MVP-list)
 * [Schema](https://github.com/aweil13/ChartMyCourse/wiki/Schema)
+* [Sample State](https://github.com/aweil13/ChartMyCourse/wiki/Sample-State)
