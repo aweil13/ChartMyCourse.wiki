@@ -14,13 +14,14 @@
 * index on session_token, unique: true
 
 ## courses
-| column name | data type | details                        |
-|------------:|-----------|--------------------------------|
+| column name | data type |             details            |
+|-------------|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
 | creator_id  | integer   | not null, indexed, foreign key |
 | name        | string    | not null, indexed              |
 | distance    | float     | not null                       |
-| waypoints   | float     | not null, not null             |
+| start_point | float     | not null                       |
+| end_point   | float     | not null                       |
 | description | text      | not null                       |
 | create_at   | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
