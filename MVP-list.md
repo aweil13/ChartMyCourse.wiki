@@ -16,8 +16,8 @@ ChartMyCourse, a MapMyRun clone, is a fitness tracking application that allows u
 # 4. Friending(2 days)
   *  Logged in users can add other users to a friend list, can accept/reject friend requests from other users
 
-# 5. Comments on Runs(2 days)
-  *  Logged in users can comment on friends or public runs.
+# 5. Comments on Courses(2 days)
+  *  Logged in users can comment on friends or public courses.
   *  CRUD functionality
 
 # 6. Dashboard that tracks completed/wishlist runs(2 days)
