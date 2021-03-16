@@ -20,7 +20,7 @@ ChartMyCourse, a MapMyRun clone, is a fitness tracking application that allows u
   *  Logged in users can comment on friends or public courses.
   *  CRUD functionality
 
-# 6. Dashboard that tracks completed/wishlist runs(2 days)
+# 6. Dashboard that tracks completed runs(2 days)
   *  Users have a private dashboard that tracks runs they have completed.
   *  Dashboard also has runs they wish to complete.
 
