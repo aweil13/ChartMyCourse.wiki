@@ -21,16 +21,18 @@
 
 ## courses
 | column name | data type |             details            |
-|-------------|:---------:|:------------------------------:|
-| id          | integer   | not null, primary key          |
-| creator_id  | integer   | not null, indexed, foreign key |
-| name        | string    | not null, indexed              |
-| distance    | float     | not null                       |
-| start_point | float     | not null                       |
-| end_point   | float     | not null                       |
-| description | text      | not null                       |
-| create_at   | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+|:-----------:|:---------:|:------------------------------:|
+|      id     |  integer  |      not null, primary key     |
+|  creator_id |  integer  | not null, indexed, foreign key |
+|     name    |   string  |        not null, indexed       |
+|   distance  |   float   |            not null            |
+|  start_lat  |   float   |            not null            |
+|  start_long |   float   |            not null            |
+|   end_lat   |   float   |            not null            |
+|   end_long  |   float   |            not null            |
+| description |    text   |            not null            |
+|  create_at  |  datetime |            not null            |
+|  updated_at |  datetime |            not null            |
 * creator_id corresponds to users
 * index on name
 * index on creator_id
