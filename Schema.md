@@ -33,6 +33,17 @@
 * index on name
 * index on creator_id
 
+## waypoints
+| column name | data type |             details            |
+|:-----------:|:---------:|:------------------------------:|
+|      id     |  integer  |      not null, primary key     |
+|   course_id  |  integer  | not null, indexed, foreign key |
+|     lat     |   float   |            not null            |
+|     long    |   float   |            not null            |
+|  create_at  |  datetime |            not null            |
+|  updated_at |  datetime |            not null            |
+*course_id corresponds to a course
+
 ## comments
 |  column name | data type | details                        |
 |-------------:|-----------|--------------------------------|
