@@ -42,7 +42,7 @@
 |     long    |   float   |            not null            |
 |  create_at  |  datetime |            not null            |
 |  updated_at |  datetime |            not null            |
-*course_id corresponds to a course
+* course_id corresponds to a course
 
 ## comments
 |  column name | data type | details                        |
